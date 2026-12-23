@@ -40,9 +40,9 @@ export default function Home() {
                 ПЕРЕЙТИ ДО КРАМНИЦІ
               </button>
             </div>
-            <div className="w-full max-w-2xl">
+            {/*<div className="w-full max-w-2xl">
               <img src={PRODUCTS[0].image} alt="Hero" referrerPolicy="no-referrer" className="vision-border grayscale contrast-150" />
-            </div>
+            </div> */}
           </div>
         </section>
 
