@@ -29,8 +29,8 @@ export default function Home() {
       <div className="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-12 space-y-20">
         {/* Hero Section */}
         <section className="vision-border p-12 bg-zinc-900">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div className="space-y-8">
+          <div className="flex flex-col gap-10">
+            <div className="space-y-8 min-w-0">
               <h1 className="text-6xl md:text-8xl font-black text-white">Свіжість української ниви до вашого столу</h1>
               <p className="text-2xl font-bold text-white max-w-xl">Прозорий місток між локальними виробниками та свідомими споживачами.</p>
               <button 
@@ -40,7 +40,7 @@ export default function Home() {
                 ПЕРЕЙТИ ДО КРАМНИЦІ
               </button>
             </div>
-            <div className="hidden md:block">
+            <div className="w-full max-w-2xl">
               <img src={PRODUCTS[0].image} alt="Hero" referrerPolicy="no-referrer" className="vision-border grayscale contrast-150" />
             </div>
           </div>
